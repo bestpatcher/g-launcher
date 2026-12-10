@@ -1,0 +1,9 @@
+# Build artifacts
+venv/
+build/
+dist/
+dist_diag/
+*.spec
+
+# Bundled product binaries are baked in at build time locally, not stored in this public repo.
+bundled/*.exe
