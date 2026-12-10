@@ -117,7 +117,7 @@ function submit(){
  const k=$('#key').value.trim();const b=$('#continue');
  b.disabled=true;b.textContent='Checking…';$('#status').textContent='Validating key…';$('#status').className='status';
  window.pywebview.api.validate(k).then(r=>{
-  if(r.ok){isDev=!!r.dev;userKey=k;if(isDev)$('#profileBtn').classList.add('on');$('#status').textContent=r.message;$('#status').className='status ok';setTimeout(()=>{$('#welcome').style.display='none';$('#app').style.display='block';buildMenu();showToast('Questions or anything business-related? Contact @adzjhf',5000);},250);}
+  if(r.ok){isDev=!!r.dev;userKey=k;if(isDev)$('#profileBtn').classList.add('on');$('#status').textContent=r.message;$('#status').className='status ok';setTimeout(()=>{$('#welcome').style.display='none';$('#app').style.display='block';buildMenu();showToast('Questions or anything business-related? Contact @adzjhf or @keep_clickin6',5000);},250);}
   else{b.disabled=false;b.textContent='Continue';$('#status').textContent=r.message;$('#status').className='status err';}
  });
 }

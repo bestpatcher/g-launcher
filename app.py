@@ -30,7 +30,7 @@ import urllib.error
 
 import webview
 
-__version__ = "2.1.0"
+__version__ = "2.2.0"
 
 DEV_KEY_HASH = "ade91c60911e9162704edaf07f678c8a82803be5edbb4231461001966f047888"
 LOCKED_FILES = {"WhitelistDiscordClient.exe"}
